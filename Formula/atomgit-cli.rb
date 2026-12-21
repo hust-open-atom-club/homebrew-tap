@@ -2,8 +2,8 @@ class AtomgitCli < Formula
   desc "Command-line interface for AtomGit"
   homepage "https://atomgit.com/hust-open-atom-club/atomgit-cli"
   url "https://atomgit.com/hust-open-atom-club/atomgit-cli.git",
-      revision: "0770aa6f79e24ba8b18c4fb134f724e112a549d3"
-  version "0.7.6-0.20261217055149-0770aa6f79e2"
+      revision: "2a656e7f7f7b6cda22e1f3562d1696ad13b0d4e4"
+  version "0.7.6-0.20261221052428-2a656e7f7f7b"
   license "MulanPSL-2.0"
 
   depends_on "go" => :build
